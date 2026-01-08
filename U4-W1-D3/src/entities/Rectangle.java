@@ -17,8 +17,4 @@ public class Rectangle {
         return 2 * (this.l + this.h) ;
     }
 
-    public void stampaRettangolo(){
-        System.out.println("L'area del rettangolo è: " +this.getArea());
-        System.out.println("Il perimetro del rettangolo è: " +this.getPerimeter());
-    }
 }
